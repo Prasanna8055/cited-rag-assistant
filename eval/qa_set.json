@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "question": "How does Retrieval-Augmented Generation ground answers?",
+    "expected_answer": "By combining search/retrieval with text generation using source documents.",
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "question": "Why does splitting text into overlapping chunks with metadata help?",
+    "expected_answer": "It helps preserve context and supports citations.",
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "question": "What is the exact exam syllabus for Semester 6 Computer Networks?",
+    "expected_answer": null,
+    "answerable": false
+  }
+]
